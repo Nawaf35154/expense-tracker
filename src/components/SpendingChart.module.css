@@ -1,0 +1,47 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-1);
+  margin-bottom: 1.25rem;
+}
+
+.chartWrap {
+  width: 100%;
+}
+
+.empty {
+  color: var(--text-3);
+  font-size: 14px;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.tooltip {
+  background: var(--text-1);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.tooltipLabel {
+  font-weight: 500;
+  color: rgba(255,255,255,0.7);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tooltipValue {
+  font-weight: 600;
+  font-size: 15px;
+}

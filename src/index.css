@@ -1,0 +1,44 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:        #f5f4f0;
+  --surface:   #ffffff;
+  --border:    #e8e6df;
+  --border-2:  #d4d1c8;
+  --text-1:    #1a1916;
+  --text-2:    #6b6960;
+  --text-3:    #9e9c94;
+  --accent:    #1a6b4a;
+  --accent-bg: #e8f5ef;
+  --accent-2:  #d4753a;
+  --accent-2bg:#fdf0e8;
+  --danger:    #c0392b;
+  --danger-bg: #fdf0ef;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow:    0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text-1);
+  min-height: 100vh;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, button, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
